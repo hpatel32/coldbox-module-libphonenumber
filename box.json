@@ -52,5 +52,5 @@
         "watchPaths":"**.cfc"
     },
     "type":"modules",
-    "version":"8.13.11+0001"
+    "version":"9.0.34+0001"
 }
